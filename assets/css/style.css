@@ -740,7 +740,7 @@ img {
 
 .philosophy-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.5rem;
 }
 
@@ -786,6 +786,12 @@ img {
   background: rgba(6, 182, 212, 0.1);
   color: var(--accent-cyan);
   border-color: rgba(6, 182, 212, 0.2);
+}
+
+.philosophy-card:nth-child(4) .philosophy-icon {
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--accent-amber);
+  border-color: rgba(245, 158, 11, 0.2);
 }
 
 .philosophy-title {
@@ -988,7 +994,24 @@ img {
   font-size: 1rem;
   font-weight: 600;
   color: var(--accent-indigo);
+  margin-bottom: 0.65rem;
+}
+
+.role-tech-stack {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  background: rgba(61, 220, 132, 0.05);
+  border-left: 3px solid var(--accent-android);
+  padding: 0.5rem 0.85rem;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.role-tech-stack strong {
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
 }
 
 .timeline-highlights {
@@ -2041,6 +2064,15 @@ img {
     font-size: 10pt !important;
     color: #374151 !important;
     font-weight: 600;
+  }
+
+  .role-tech-stack {
+    background: transparent !important;
+    border-left: 2pt solid #059669;
+    padding: 0.2rem 0 0.2rem 0.5rem !important;
+    font-size: 8.5pt !important;
+    color: #374151 !important;
+    margin-bottom: 0.45rem !important;
   }
 
   .timeline-date-badge {

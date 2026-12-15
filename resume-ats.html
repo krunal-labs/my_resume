@@ -6,7 +6,7 @@
   <style>
     @page {
       size: letter;
-      margin: 0.42in 0.5in 0.42in 0.5in;
+      margin: 0.4in 0.48in 0.4in 0.48in;
     }
     
     * {
@@ -19,19 +19,19 @@
       font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
       color: #1f2937;
       background: #ffffff;
-      font-size: 8.4pt;
-      line-height: 1.28;
+      font-size: 8.2pt;
+      line-height: 1.25;
     }
 
     /* Header */
     .header {
       text-align: center;
-      margin-bottom: 7pt;
-      padding-bottom: 5pt;
+      margin-bottom: 6pt;
+      padding-bottom: 4pt;
     }
 
     .name {
-      font-size: 17pt;
+      font-size: 16.5pt;
       font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
@@ -40,14 +40,14 @@
     }
 
     .title {
-      font-size: 10pt;
+      font-size: 9.8pt;
       font-weight: 600;
       color: #374151;
-      margin-bottom: 4pt;
+      margin-bottom: 3.5pt;
     }
 
     .contact-info {
-      font-size: 8.2pt;
+      font-size: 8.1pt;
       color: #374151;
     }
 
@@ -63,11 +63,11 @@
 
     /* Section Styling */
     .section {
-      margin-bottom: 7pt;
+      margin-bottom: 6pt;
     }
 
     .section-title {
-      font-size: 9.2pt;
+      font-size: 9pt;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.05em;
@@ -81,8 +81,8 @@
     .summary-text {
       text-align: justify;
       color: #1f2937;
-      font-size: 8.3pt;
-      line-height: 1.28;
+      font-size: 8.1pt;
+      line-height: 1.25;
     }
 
     /* Skills Grid */
@@ -91,12 +91,12 @@
     }
 
     .skills-list li {
-      margin-bottom: 2pt;
-      font-size: 8.2pt;
+      margin-bottom: 1.8pt;
+      font-size: 8pt;
       color: #1f2937;
-      line-height: 1.25;
-      padding-left: 10pt;
-      text-indent: -10pt;
+      line-height: 1.22;
+      padding-left: 9pt;
+      text-indent: -9pt;
     }
 
     .skill-category {
@@ -117,48 +117,75 @@
     }
 
     .company-name {
-      font-size: 8.8pt;
+      font-size: 8.7pt;
       font-weight: 700;
       color: #1e3a8a;
     }
 
+    .company-loc {
+      font-weight: 400;
+      font-style: italic;
+      color: #4b5563;
+    }
+
     .job-date {
-      font-size: 8.2pt;
+      font-size: 8pt;
       font-weight: 700;
       color: #111827;
     }
 
     .job-role {
-      font-size: 8.3pt;
+      font-size: 8.2pt;
       font-style: italic;
+      font-weight: 600;
+      color: #1f2937;
+      margin-bottom: 1.5pt;
+    }
+
+    .job-stack {
+      font-size: 7.9pt;
       color: #374151;
       margin-bottom: 2pt;
+      line-height: 1.2;
+    }
+
+    .job-stack-label {
+      font-weight: 700;
+      color: #111827;
     }
 
     .job-bullets {
-      margin-left: 14pt;
+      margin-left: 13pt;
       margin-bottom: 2pt;
     }
 
     .job-bullets li {
-      font-size: 8.1pt;
+      font-size: 7.95pt;
       color: #1f2937;
-      margin-bottom: 1.5pt;
-      line-height: 1.23;
+      margin-bottom: 1.4pt;
+      line-height: 1.22;
     }
 
     /* Notable Projects */
+    .project-group-title {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin-top: 3.5pt;
+      margin-bottom: 2pt;
+    }
+
     .projects-list {
       list-style: none;
     }
 
     .projects-list li {
-      font-size: 8.1pt;
+      font-size: 7.95pt;
       color: #1f2937;
-      margin-bottom: 2pt;
-      line-height: 1.23;
-      padding-left: 10pt;
-      text-indent: -10pt;
+      margin-bottom: 1.8pt;
+      line-height: 1.22;
+      padding-left: 9pt;
+      text-indent: -9pt;
     }
 
     .project-name {
@@ -177,12 +204,12 @@
     }
 
     .cert-list li, .edu-list li {
-      font-size: 8.2pt;
+      font-size: 8pt;
       color: #1f2937;
-      margin-bottom: 2pt;
-      line-height: 1.25;
-      padding-left: 10pt;
-      text-indent: -10pt;
+      margin-bottom: 1.8pt;
+      line-height: 1.22;
+      padding-left: 9pt;
+      text-indent: -9pt;
     }
 
     .bullet-bold {
@@ -199,7 +226,7 @@
 </head>
 <body>
 
-  <!-- Header -->
+  <!-- Header (Zero Phone / Zero Email for public ATS copy) -->
   <header class="header">
     <div class="name">KRUNAL PANCHAL</div>
     <div class="title">Lead Mobile Engineer</div>
@@ -208,7 +235,7 @@
       <span class="contact-sep">|</span>
       <span>LinkedIn: <a href="https://linkedin.com/in/krunalmobile" target="_blank" rel="noopener noreferrer">linkedin.com/in/krunalmobile</a></span>
       <span class="contact-sep">|</span>
-      <span>GitHub: <a href="https://github.com/krunal-labs" target="_blank" rel="noopener noreferrer">krunal-labs</a></span>
+      <span>GitHub: <a href="https://github.com/krunal-labs" target="_blank" rel="noopener noreferrer">github.com/krunal-labs</a></span>
       <span class="contact-sep">|</span>
       <span>Portfolio: <a href="https://krunal-labs.github.io" target="_blank" rel="noopener noreferrer">krunal-labs.github.io</a></span>
     </div>
@@ -218,7 +245,7 @@
   <section class="section">
     <div class="section-title">SUMMARY</div>
     <p class="summary-text">
-      Lead Mobile Engineer with 11+ years architecting and shipping scalable Android, iOS, and cross-platform applications across 5+ countries, including 5+ years in technical lead roles directing distributed engineering teams. Proven record directing end-to-end product lifecycles, having launched 250+ applications from MVP design through production deployment, maintaining &gt;90% crash-free session rates across multi-million user bases. Driven by a pragmatic engineering philosophy: building clean, maintainable architecture (MVI, MVVM, Clean Architecture) that eliminates unnecessary complexity while ensuring long-term maintainability. Experienced technical lead adept at owning architectural decisions, running sprint planning and estimation, conducting code reviews, and mentoring engineers, with a track record of translating business requirements into architectural documentation and technical roadmaps. Full-stack proficient with Python, Node/JS, and REST/GraphQL APIs, enabling robust API contract design, CI/CD build automation, and engineering leadership across distributed teams.
+      Lead Mobile Engineer with 12+ years architecting and shipping scalable Android, iOS, and cross-platform applications across 5+ countries, including 5+ years in technical lead roles directing distributed engineering teams. Proven record directing end-to-end product lifecycles, having launched 150+ applications from MVP design through production deployment with high crash-free session stability across multi-million user bases. Driven by a pragmatic engineering philosophy: building clean, maintainable architecture (MVI, MVVM, Clean Architecture) that eliminates unnecessary complexity and supports long-term scalability. Experienced technical lead adept at owning architectural decisions, running sprint planning and estimation, conducting code reviews, and mentoring engineers, with a track record of translating business requirements into architectural documentation and technical roadmaps. Full-stack and AI-augmented engineer proficient with Python, Node.js, REST/GraphQL APIs, and modern AI coding workflows (Cursor, GitHub Copilot, Claude Code, Gemini/Antigravity, MCP), driving spec-driven delivery, CI/CD automation, and code quality across distributed teams.
     </p>
   </section>
 
@@ -227,14 +254,16 @@
     <div class="section-title">TECHNICAL SKILLS</div>
     <ul class="skills-list">
       <li><span class="skill-category">• Languages &amp; Platforms:</span> Android, iOS, Kotlin, Java, Swift, Dart, Python, JavaScript/TypeScript</li>
-      <li><span class="skill-category">• Cross-Platform:</span> Flutter, React Native, Kotlin Multiplatform (KMM)</li>
-      <li><span class="skill-category">• Architecture &amp; Patterns:</span> MVVM, MVI, Clean Architecture, Repository Pattern, BLOC, Offline-First, State Management, Dependency Injection</li>
-      <li><span class="skill-category">• Android/iOS Toolkit:</span> Jetpack Compose UI, SwiftUI, RxJava, Kotlin Coroutines, Android SDK, SQLite, Room, Android Studio, XCode, Fastlane, Jenkins, CI/CD, Git</li>
+      <li><span class="skill-category">• Cross-Platform:</span> Flutter, React Native (React Native CLI, Expo), Kotlin Multiplatform (KMP / KMM)</li>
+      <li><span class="skill-category">• Architecture &amp; Patterns:</span> MVVM, MVI, Clean Architecture, Repository Pattern, BLoC, Provider, Riverpod, GetX, Redux / Redux Toolkit, Context API, React Hooks, Offline-First, State Management, Dependency Injection</li>
+      <li><span class="skill-category">• Android/iOS Toolkit:</span> Jetpack Compose UI, SwiftUI, RxJava, Kotlin Coroutines, Android SDK, SQLite, Room, Android Studio, Xcode, Fastlane, Jenkins, CI/CD, Git</li>
+      <li><span class="skill-category">• Flutter &amp; React Native Toolkit:</span> Dio, Sqflite, Hive, SharedPreferences, Flutter DevTools, Hermes, Metro, Axios, AsyncStorage, MMKV, CodePush</li>
       <li><span class="skill-category">• Connectivity &amp; Hardware:</span> Bluetooth/BLE, GATT, USB, UART, MODBUS, WebSocket, MQTT, WebRTC, RESTful APIs, GraphQL</li>
       <li><span class="skill-category">• Maps &amp; Location:</span> Google Maps, Here Maps, Mapbox, Geofencing, Location Services, Indoor Navigation, Wearables</li>
       <li><span class="skill-category">• Media &amp; AR:</span> Augmented Reality (ARCore), 360° Immersive Media, Media Playback, Audio/Video Calling (Agora, Twilio, WebRTC)</li>
       <li><span class="skill-category">• Backend &amp; Cloud:</span> Firebase (Auth, Realtime DB, Firestore, Crashlytics, Analytics), Push Notifications, Payment Gateways (Stripe, PayPal, Razorpay), Billing/Subscriptions</li>
-      <li><span class="skill-category">• Quality &amp; Practices:</span> Unit Testing (JUnit/Espresso), Profiling, LeakCanary, Sentry, Performance Optimization, SDK Architecture &amp; Publishing, Localization, RTL/Dark-Light UI, Technical Leadership, AI-Assisted Development</li>
+      <li><span class="skill-category">• AI-Augmented Engineering:</span> Cursor, GitHub Copilot, Claude Code, Gemini / Antigravity, Prompt Engineering, Spec-Driven Development, Agentic Workflows, MCP (Model Context Protocol), AI-Assisted Refactoring, Automated Test Generation, AI Code Review</li>
+      <li><span class="skill-category">• Quality &amp; Practices:</span> Unit, Widget &amp; E2E Testing (JUnit, Espresso, Flutter Widget &amp; Integration Testing, Jest, React Native Testing Library, Detox), Profiling, LeakCanary, Sentry, Performance Optimization, SDK Architecture &amp; Publishing, Localization, RTL/Dark-Light UI, Technical Leadership</li>
     </ul>
   </section>
 
@@ -245,110 +274,116 @@
     <!-- Deceauratio -->
     <div class="job-block">
       <div class="job-header">
-        <span class="company-name">Deceauratio (Belgium – Remote – contract)</span>
-        <span class="job-date">Since Apr 2026</span>
+        <span class="company-name">Deceauratio <span class="company-loc">(Belgium – Remote, Contract)</span></span>
+        <span class="job-date">Apr 2026 – Present</span>
       </div>
-      <div class="job-role">Lead Mobile Engineer — Technical Consultant — Android, iOS, TechOps</div>
+      <div class="job-role">Lead Mobile Engineer — Technical Consultant</div>
+      <div class="job-stack"><span class="job-stack-label">Tech Stack:</span> Android, iOS, Unity, Laravel, Node.js, Linux, TechOps, AI-Augmented Workflows (Cursor, Claude Code, Gemini / Antigravity, MCP)</div>
       <ul class="job-bullets">
         <li>Directed dual-platform mobile delivery and Unity integration, managing end-to-end release cycles on Google Play and Apple App Store while embedding and testing complex Unity runtime exports within native Android and iOS containers.</li>
-        <li>Slashed monthly infrastructure and operational expenses by 78% by re-architecting server hosting and migrating from paid platforms to cost-effective Git workflows according to user acquisition and active users on app.</li>
-        <li>Orchestrated end-to-end server migration and CMS management via SSH, configuring Linux environments for the core Laravel Node, CMS, provisioning SSL/TLS certificates, managing DNS/CNAME routing, and maintaining backend features using AI-assisted and custom code workflows and final deployment.</li>
+        <li>Slashed monthly infrastructure and operational expenses by 78% by re-architecting server hosting and migrating from paid platforms to cost-effective Git-based deployment workflows scaled to user acquisition and active app usage.</li>
+        <li>Orchestrated end-to-end server migration and CMS administration via SSH, configuring Linux environments for Laravel and Node.js backend services, provisioning SSL/TLS certificates, managing DNS/CNAME routing, and accelerating backend API and CMS delivery through spec-driven, agentic AI workflows (Cursor, Claude Code, Gemini / Antigravity, MCP, prompt engineering).</li>
       </ul>
     </div>
 
     <!-- Mapsted Inc. -->
     <div class="job-block">
       <div class="job-header">
-        <span class="company-name">Mapsted Inc. (Canada – Remote)</span>
+        <span class="company-name">Mapsted Inc. <span class="company-loc">(Canada – Remote)</span></span>
         <span class="job-date">Jul 2024 – Apr 2026</span>
       </div>
-      <div class="job-role">Lead Mobile Engineer — Maps SDK, Android, Kotlin Multiplatform (KMM), iOS</div>
+      <div class="job-role">Lead Mobile Engineer</div>
+      <div class="job-stack"><span class="job-stack-label">Tech Stack:</span> Maps SDK, Android, Kotlin Multiplatform (KMP / KMM), iOS, Python, AI-Augmented Development</div>
       <ul class="job-bullets">
-        <li>Maintained a 90% crash-free session rate across 10M+ user sessions by profiling memory allocations, resolving critical memory leaks via LeakCanary, and eliminating Application Not Responding (ANR) bottlenecks.</li>
-        <li>Architected modular SDK components across 25+ modules for scalable third-party enterprise integrations, including building 1 greenfield Kotlin Multiplatform (KMM) indoor navigation SDK from scratch.</li>
-        <li>Optimized vector map rendering performance by 55% and reduced memory footprint for dense indoor venue datasets by 60%.</li>
-        <li>Implemented a request-collapsing pattern improving concurrent request efficiency by 80%, and refined multi-tier cache hierarchies to cut redundant network calls by 60%.</li>
+        <li>Delivered high crash-free session stability across 10M+ user sessions by profiling memory allocations, resolving critical memory leaks via LeakCanary, and eliminating Application Not Responding (ANR) bottlenecks.</li>
+        <li>Architected modular SDK components across 25+ modules for scalable third-party enterprise integrations, including building a greenfield Kotlin Multiplatform (KMP / KMM) indoor navigation SDK from scratch.</li>
       </ul>
       <div class="page-break"></div>
-      <ul class="job-bullets" style="margin-top: 4pt;">
+      <ul class="job-bullets" style="margin-top: 3pt;">
+        <li>Optimized vector map rendering performance by 55% and reduced memory footprint for dense indoor venue datasets by 60%.</li>
+        <li>Implemented a request-collapsing pattern improving concurrent request efficiency by 80%, and refined multi-tier cache hierarchies to cut redundant network calls by 60%.</li>
         <li>Built automated Python CI/CD scripts for continuous integration, automated artifact packaging, semantic versioning, and distribution verification.</li>
-        <li>Authored comprehensive technical architecture documentation, led sprint estimations, enforced rigorous code review standards, and mentored 4 developers within a 100+ distributed engineering team.</li>
-        <li>Acted as technical lead for the Android/KMM workstream, owning architectural decisions, setting coding standards, and running design reviews to align implementation with cross-platform SDK roadmap goals.</li>
-        <li>Coordinated release planning and technical risk assessment with engineering managers and QA leads, ensuring on-time delivery across a 100+ person distributed engineering organization.</li>
+        <li>Authored comprehensive technical architecture documentation, led sprint estimations, and mentored 4 developers within a 100+ person distributed engineering organization—integrating GitHub Copilot, Cursor, AI-assisted refactoring, automated test generation, and AI code review into team quality standards.</li>
+        <li>Acted as technical lead for the Android/KMP workstream—owning architectural decisions, coding standards, design reviews, release planning, and technical risk assessments in alignment with engineering managers, QA leads, and the cross-platform SDK roadmap.</li>
       </ul>
     </div>
 
     <!-- Techtic Solutions -->
     <div class="job-block">
       <div class="job-header">
-        <span class="company-name">Techtic Solutions Pvt. Ltd. (India – Remote)</span>
+        <span class="company-name">Techtic Solutions Pvt. Ltd. <span class="company-loc">(India – Remote)</span></span>
         <span class="job-date">Dec 2021 – Apr 2024</span>
       </div>
-      <div class="job-role">Senior Android Developer — Android, iOS, Flutter, React Native</div>
+      <div class="job-role">Senior Android Developer</div>
+      <div class="job-stack"><span class="job-stack-label">Tech Stack:</span> Android, iOS, Flutter, React Native, Kotlin, Dart, JavaScript/TypeScript</div>
       <ul class="job-bullets">
-        <li>Led mobile architecture and end-to-end delivery for 10+ production applications across US and EU markets, sustaining &gt;99.8% crash-free rates across 50,000+ active users.</li>
+        <li>Led mobile architecture and end-to-end delivery for 10+ production applications across US and EU markets, sustaining crash-free sessions across 50,000+ active users.</li>
         <li>Refactored legacy codebases into modular Clean Architecture (MVI/MVVM/BLoC), reducing regression defects by 30% and accelerating feature delivery cycles by 35%.</li>
-        <li>Achieved 80%+ unit test coverage on core business logic using JUnit and Mockito, integrating automated Espresso UI testing suites to safeguard production releases.</li>
-        <li>Configured telemetry and analytics pipelines using Firebase Remote Config, Crashlytics, and custom event schemas for structured A/B testing to guide product iterations.</li>
+        <li>Architected and shipped cross-platform applications using Flutter (BLoC, Provider, Riverpod, GetX, Dio, Hive, Sqflite, Flutter DevTools) and React Native (React Native CLI, Expo, Redux Toolkit, Context API, React Hooks, Hermes, Metro, Axios, AsyncStorage, MMKV, CodePush).</li>
+        <li>Achieved 80%+ unit test coverage on core business logic using JUnit and Mockito, alongside automated UI and cross-platform test suites (Espresso, Flutter Widget &amp; Integration Testing, Jest, React Native Testing Library, Detox) to safeguard production releases.</li>
         <li>Served as primary technical lead and client liaison, translating product specifications into clear engineering documentation, technical roadmaps, and delivery estimates while mentoring 3+ engineers.</li>
         <li>Dedicated Senior Android Developer for Utility NYC, USA — directed native Android engineering for high-impact US clients, delivering Mount Sinai Parenting Centre, MindFitness, and GIA Diamonds apps with zero-defect releases.</li>
         <li>Dedicated Senior Android Developer for Kompaio, Belgium — architected an offline-first navigation app from scratch (10,000+ users); developed dynamic CMS-driven guide engines, Mapbox routing, and ARCore 360° media rendering across 30+ production releases.</li>
-        <li>Led a team of Android and cross-platform engineers as technical lead, owning sprint planning, task breakdown, and technical decision-making across concurrent client engagements.</li>
-        <li>Drove architectural governance across projects by defining reusable module standards and reviewing pull requests to maintain consistency, code quality, and long-term maintainability.</li>
+        <li>Led a team of Android and cross-platform engineers as technical lead, owning sprint planning, task breakdown, reusable module standards, pull request governance, and technical decision-making across concurrent client engagements.</li>
       </ul>
     </div>
 
     <!-- Sapratigs LLP -->
     <div class="job-block">
       <div class="job-header">
-        <span class="company-name">Sapratigs LLP (India – Remote)</span>
+        <span class="company-name">Sapratigs LLP <span class="company-loc">(India – Remote)</span></span>
         <span class="job-date">Jan 2020 – Sep 2021</span>
       </div>
-      <div class="job-role">Senior Android Developer — Android, iOS, Flutter, Hardware &amp; BLE</div>
+      <div class="job-role">Senior Android Developer</div>
+      <div class="job-stack"><span class="job-stack-label">Tech Stack:</span> Android, iOS, Flutter, Hardware &amp; BLE</div>
       <ul class="job-bullets">
         <li>Engineered hardware-connected Android applications interfacing with external BLE/GATT devices, managing concurrent real-time data sync across 25+ peripheral sensors.</li>
+        <li>Built cross-platform Flutter companion modules (Provider, Sqflite, SharedPreferences) interfacing with native Android BLE/GATT services for real-time sensor monitoring and field diagnostics.</li>
         <li>Architected fault-tolerant background services, connection-retry state machines, and local Room/SQLite persistence pipelines for automated daily diagnostic reporting.</li>
         <li>Optimized location tracking algorithms for low battery consumption and uninterrupted, long-running hardware deployments.</li>
-        <li>Served as technical lead for the hardware-integration team, owning sprint estimation, task delegation, and code review for BLE/GATT connectivity modules across the product line.</li>
-        <li>Mentored junior engineers on hardware-connected Android development practices and established internal documentation standards for diagnostic reporting pipelines.</li>
+        <li>Served as technical lead for the hardware-integration team, owning sprint estimation, task delegation, code review for BLE/GATT connectivity modules, junior engineer mentoring, and diagnostic documentation standards.</li>
       </ul>
     </div>
 
     <!-- Novus Logics -->
     <div class="job-block">
       <div class="job-header">
-        <span class="company-name">Novus Logics (India – Remote)</span>
+        <span class="company-name">Novus Logics <span class="company-loc">(India – Remote)</span></span>
         <span class="job-date">Sep 2018 – Jan 2020</span>
       </div>
-      <div class="job-role">Senior Android Developer — Android, iOS, React Native, Flutter</div>
+      <div class="job-role">Senior Android Developer</div>
+      <div class="job-stack"><span class="job-stack-label">Tech Stack:</span> Android, iOS, React Native, Flutter</div>
       <ul class="job-bullets">
-        <li>Delivered 5+ production Android applications across e-commerce, POS, and social networking (50,000+ users) utilizing modular MVVM architectures in Java and Kotlin.</li>
+        <li>Delivered 5+ production Android and cross-platform applications (React Native, Flutter) across e-commerce, POS, and social networking (50,000+ users) utilizing modular MVVM, Redux, Context API, and React Hooks architectures in Java, Kotlin, Dart, and JavaScript.</li>
         <li>Integrated RESTful and GraphQL endpoints with optimized caching layers, reducing network payload latency by 25%.</li>
+        <li>Built cross-platform MVP applications using React Native and Flutter to accelerate early-stage product launches.</li>
       </ul>
     </div>
 
     <!-- Squirrel Softech Pvt. Ltd. -->
-    <div class="job-block">
+    <div class="page-break"></div>
+    <div class="job-block" style="margin-top: 3pt;">
       <div class="job-header">
-        <span class="company-name">Squirrel Softech Pvt. Ltd. (India)</span>
+        <span class="company-name">Squirrel Softech Pvt. Ltd. <span class="company-loc">(India)</span></span>
         <span class="job-date">Nov 2016 – Sep 2018</span>
       </div>
       <div class="job-role">Android Developer</div>
+      <div class="job-stack"><span class="job-stack-label">Tech Stack:</span> Android, Java, Kotlin, Android Jetpack</div>
       <ul class="job-bullets">
         <li>Published 15+ native Android apps (2,000–10,000+ DAU) from concept to deployment, refactoring legacy components to modern Android Jetpack standards while mentoring 5 junior developers.</li>
       </ul>
     </div>
 
     <!-- Treewind Infotech -->
-    <div class="page-break"></div>
-    <div class="job-block" style="margin-top: 4pt;">
+    <div class="job-block">
       <div class="job-header">
-        <span class="company-name">Treewind Infotech (India)</span>
+        <span class="company-name">Treewind Infotech <span class="company-loc">(India)</span></span>
         <span class="job-date">Jul 2014 – Oct 2016</span>
       </div>
       <div class="job-role">Android Developer</div>
+      <div class="job-stack"><span class="job-stack-label">Tech Stack:</span> Android, Java, SQLite, REST APIs</div>
       <ul class="job-bullets">
-        <li>Engineered native Android client apps for products of restaurant management, real estate CRM and large scaled payroll systems and more than 3+ products performed full-lifecycle development including 5+ applications targeting 10k customers.</li>
+        <li>Engineered native Android client applications for restaurant management, real estate CRM, and large-scale payroll systems, delivering full-lifecycle development across 3+ core products and 5+ applications targeting 10,000+ customers.</li>
       </ul>
     </div>
   </section>
@@ -356,23 +391,33 @@
   <!-- Notable Projects -->
   <section class="section">
     <div class="section-title">NOTABLE PROJECTS</div>
+
+    <div class="project-group-title">Consumer E-Commerce, Retail &amp; Entertainment</div>
     <ul class="projects-list">
-      <li>• <span class="project-name">Joom — Online Shopping</span> — Global e-commerce application (100M+ downloads, 4.5★) featuring high-concurrency feeds, modular architecture, and localized checkout flows. (<a href="https://play.google.com/store/apps/details?id=com.joom" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
-      <li>• <span class="project-name">LightInTheBox — Global Shopping</span> — High-volume international retail app (10M+ downloads) featuring dynamic product catalogs, multi-currency payments, and deep-link routing. (<a href="https://play.google.com/store/apps/details?id=com.lightinthebox.android" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
-      <li>• <span class="project-name">Tiqets — Culture &amp; Entertainment</span> — Worldwide attraction booking platform (1M+ downloads, 4.7★) with dynamic venue maps, offline ticket access, and integrated payment gateways. (<a href="https://play.google.com/store/apps/details?id=com.tiqets.tiqetsapp" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
+      <li>• <span class="project-name">Joom — Online Shopping</span> — Global e-commerce application (100M+ downloads, 4.5/5 rating) featuring high-concurrency feeds, modular architecture, and localized checkout flows. (<a href="https://play.google.com/store/apps/details?id=com.joom" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
+      <li>• <span class="project-name">LightInTheBox — Global Shopping</span> — High-volume international retail app (10M+ downloads) featuring dynamic product catalogs, multi-currency payments, and deep-link routing. (<a href="https://play.google.com/store/apps/details?id=com.lightinthebox.android" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
+      <li>• <span class="project-name">Tiqets — Culture &amp; Entertainment</span> — Worldwide attraction booking platform (1M+ downloads, 4.7/5 rating) with dynamic venue maps, offline ticket access, and integrated payment gateways. (<a href="https://play.google.com/store/apps/details?id=com.tiqets.tiqetsapp" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
       <li>• <span class="project-name">Home Centre &amp; Splash Fashions</span> — Flagship retail applications for Landmark Group (1M+ downloads each) with omnichannel inventory search, loyalty programs, and secure checkout. (<a href="https://play.google.com/store/apps/details?id=com.landmarkgroup.homecentrestores" target="_blank" rel="noopener noreferrer">Home Centre</a>) (<a href="https://play.google.com/store/apps/details?id=com.landmarkgroup.splashfashions" target="_blank" rel="noopener noreferrer">Splash Fashions</a>)</li>
-      <li>• <span class="project-name">Map Marker</span> — Spatial location management app (1M+ downloads, 4.6★) featuring custom GPS waypoint tracking, spatial polygon clustering, and offline map overlays. (<a href="https://play.google.com/store/apps/details?id=com.exlyo.mapmarker" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
-      <li>• <span class="project-name">Beyond Budget — Expense Tracker</span> — Offline-first personal finance tracker (100k+ downloads, 4.6★) built with reactive Room database caching and financial visualization. (<a href="https://play.google.com/store/apps/details?id=com.beyondbudget" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
-      <li>• <span class="project-name">GetLead CRM</span> — Mobile sales and lead management CRM with automated lead routing, call activity logging, and real-time cloud synchronization. (<a href="https://play.google.com/store/apps/details?id=com.getlead.app" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
-      <li>• <span class="project-name">Tooth Tycoon</span> — Interactive gamified pediatric dental health tracker with custom state-driven animations and local data persistence. (<a href="https://play.google.com/store/apps/details?id=za.co.outsourced.toothtycoonapp" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
-      <li>• <span class="project-name">Madhvi</span> — Community media and content delivery platform with real-time push messaging and media streaming. (<a href="https://play.google.com/store/apps/details?id=com.madhvi.madhviapp" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
-      <li>• <span class="project-name">Kompaio — Maps &amp; 3D Navigation</span> — Interactive city tour application featuring Mapbox routing, dynamic CMS updates, and ARCore 360° historical views. (<a href="https://play.google.com/store/apps/details?id=com.kompaio.app" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
-      <li>• <span class="project-name">Sinar MLog — BLE Data Collection</span> — Industrial BLE application executing concurrent real-time sync across 15+ agricultural hardware sensors. (<a href="https://play.google.com/store/apps/details?id=com.sinarmlog.app" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
+    </ul>
+
+    <div class="project-group-title">Maps, Indoor Wayfinding &amp; IoT / BLE</div>
+    <ul class="projects-list">
       <li>• <span class="project-name">Mapsted Locate &amp; Sandbox</span> — Enterprise indoor positioning and IoT asset tracking client applications built on proprietary indoor positioning SDKs. (<a href="https://play.google.com/store/apps/details?id=com.mapsted.locate" target="_blank" rel="noopener noreferrer">Locate</a>) (<a href="https://play.google.com/store/apps/details?id=com.mapsted.demo" target="_blank" rel="noopener noreferrer">Sandbox</a>)</li>
-      <li>• <span class="project-name">Family Table — Family Social App</span> — Group and 1:1 chat app for families, with photo/video sharing and member invites. (<a href="https://play.google.com/store/apps/details?id=com.app.familytable" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
-      <li>• <span class="project-name">CampusGo — University Wayfinding</span> — Indoor navigation app for the University of Windsor with precise wayfinding, an interactive campus directory, and a personalized event/news feed. (<a href="https://play.google.com/store/apps/details?id=com.mapsted.campusgo" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
-      <li>• <span class="project-name">Sheridan CampusWay — Campus Wayfinding</span> — Custom indoor navigation deployment built on the Mapsted Maps SDK for Sheridan College. (<a href="https://play.google.com/store/apps/details?id=com.mapsted.sheridancampusway" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
-      <li>• <span class="project-name">Mount Sinai Daily — Employee Communications App</span> — Internal community app keeping Mount Sinai staff informed and connected, built on the SocialChorus/Firstup platform. (<a href="https://play.google.com/store/apps/details?id=com.socialchorus.ihai.android.googleplay" target="_blank" rel="noopener noreferrer">Play Store</a>)</li>
+      <li>• <span class="project-name">CampusGo — University Wayfinding</span> — Indoor navigation app for the University of Windsor with precise wayfinding, an interactive campus directory, and a personalized event/news feed. (<a href="https://play.google.com/store/apps/details?id=com.mapsted.campusgo" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
+      <li>• <span class="project-name">Sheridan CampusWay — Campus Wayfinding</span> — Custom indoor navigation deployment built on the Mapsted Maps SDK for Sheridan College. (<a href="https://play.google.com/store/apps/details?id=com.mapsted.sheridancampusway" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
+      <li>• <span class="project-name">Map Marker</span> — Spatial location management app (1M+ downloads, 4.6/5 rating) featuring custom GPS waypoint tracking, spatial polygon clustering, and offline map overlays. (<a href="https://play.google.com/store/apps/details?id=com.exlyo.mapmarker" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
+      <li>• <span class="project-name">Kompaio — Maps &amp; 3D Navigation</span> — Interactive city tour application featuring Mapbox routing, dynamic CMS updates, and ARCore 360° historical views. (<a href="https://play.google.com/store/apps/details?id=com.kompaio.app" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
+      <li>• <span class="project-name">Sinar MLog — BLE Data Collection</span> — Industrial BLE application executing concurrent real-time sync across 15+ agricultural hardware sensors. (<a href="https://play.google.com/store/apps/details?id=com.sinarmlog.app" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
+    </ul>
+
+    <div class="project-group-title">Finance, CRM, Health &amp; Community</div>
+    <ul class="projects-list">
+      <li>• <span class="project-name">Beyond Budget — Expense Tracker</span> — Offline-first personal finance tracker (100k+ downloads, 4.6/5 rating) built with reactive Room database caching and financial visualization. (<a href="https://play.google.com/store/apps/details?id=com.beyondbudget" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
+      <li>• <span class="project-name">GetLead CRM</span> — Mobile sales and lead management CRM with automated lead routing, call activity logging, and real-time cloud synchronization. (<a href="https://play.google.com/store/apps/details?id=com.getlead.app" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
+      <li>• <span class="project-name">Tooth Tycoon</span> — Interactive gamified pediatric dental health tracker with custom state-driven animations and local data persistence. (<a href="https://play.google.com/store/apps/details?id=za.co.outsourced.toothtycoonapp" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
+      <li>• <span class="project-name">Madhvi</span> — Community media and content delivery platform with real-time push messaging and media streaming. (<a href="https://play.google.com/store/apps/details?id=com.madhvi.madhviapp" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
+      <li>• <span class="project-name">Family Table — Family Social App</span> — Group and 1:1 chat app for families, with photo/video sharing and member invites. (<a href="https://play.google.com/store/apps/details?id=com.app.familytable" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
+      <li>• <span class="project-name">Mount Sinai Daily — Employee Communications App</span> — Internal community app keeping Mount Sinai staff informed and connected, built on the SocialChorus/Firstup platform. (<a href="https://play.google.com/store/apps/details?id=com.socialchorus.ihai.android.googleplay" target="_blank" rel="noopener noreferrer">Google Play</a>)</li>
     </ul>
   </section>
 
@@ -389,7 +434,7 @@
     <div class="section-title">EDUCATION</div>
     <ul class="edu-list">
       <li>• <span class="bullet-bold">Diploma in Computer Engineering</span> — Gujarat Technological University, Gujarat, India (2011–2014)</li>
-      <li>• <span class="bullet-bold">H.S.C. (Science)</span> — S.P. Vidhyalaya, Gujarat, India (2011)</li>
+      <li>• <span class="bullet-bold">H.S.C. (Science)</span> — S.P. Vidyalaya, Gujarat, India (2011)</li>
       <li>• <span class="bullet-bold">S.S.C.</span> — S.P. Vidyalaya, Gujarat, India (2009)</li>
     </ul>
   </section>
